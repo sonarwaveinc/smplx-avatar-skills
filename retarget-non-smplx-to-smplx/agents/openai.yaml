@@ -1,0 +1,4 @@
+interface:
+  display_name: "Retarget to SMPL-X"
+  short_description: "Retarget arbitrary humanoid rigs to SMPL-X"
+  default_prompt: "Use $retarget-non-smplx-to-smplx to plan and validate a retarget from my source humanoid rig to SMPL-X."
