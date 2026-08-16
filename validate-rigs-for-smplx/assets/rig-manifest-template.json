@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "rig": {
+    "name": "REPLACE_WITH_RIG_NAME",
+    "source_path": "REPLACE_WITH_ABSOLUTE_PATH",
+    "source_hash": "unknown",
+    "source_format": "other",
+    "exporter": "REPLACE_WITH_TOOL_AND_VERSION",
+    "units": "unknown",
+    "handedness": "unknown",
+    "up_axis": "unknown",
+    "forward_axis": "unknown",
+    "rest_pose": "unknown",
+    "rest_pose_frame": "unknown",
+    "notes": ""
+  },
+  "bones": [
+    {
+      "name": "REPLACE_WITH_ROOT_NAME",
+      "parent": null,
+      "semantic": "unknown",
+      "kind": "deform",
+      "deforms_mesh": true,
+      "group": "other",
+      "source_index": 0,
+      "head": [0.0, 0.0, 0.0],
+      "tail": [0.0, 1.0, 0.0],
+      "local_matrix": [
+        1.0, 0.0, 0.0, 0.0,
+        0.0, 1.0, 0.0, 0.0,
+        0.0, 0.0, 1.0, 0.0,
+        0.0, 0.0, 0.0, 1.0
+      ],
+      "notes": ""
+    }
+  ]
+}

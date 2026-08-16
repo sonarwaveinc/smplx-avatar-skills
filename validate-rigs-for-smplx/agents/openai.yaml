@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate Rigs for SMPL-X"
+  short_description: "Compare rig topology before SMPL-X retargeting"
+  default_prompt: "Use $validate-rigs-for-smplx to compare my source and SMPL-X rig structures and produce a compatibility verdict."
