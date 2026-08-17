@@ -1,0 +1,16 @@
+test_id,tier,motion,required_event,production_focus,diagnostic_trigger
+idle_listening,core,Standing still while listening,stable hold and natural micro-motion,"face; gaze; head; neck; shoulders; temporal stability",full body only if sway or balance appears abnormal
+idle_speaking,core,Standing still while speaking,speech onset and sustained delivery,"lip and jaw motion; expression; gaze; head gesture; neck; shoulders",head crop if facial detail is insufficient
+walk_straight,core,Walking straight,at least two complete gait cycles,"head stabilization; gaze; torso rhythm; framing stability",full body for contacts and lower-limb alignment
+walk_while_speaking,core,Walking while speaking,overlapping gait and speech cycles,"conversational engagement; head/gaze stability; face; spine rhythm",head crop if expression or lip motion is ambiguous
+walk_start,core,Transition from standing to walking,first weight transfer and first step,"anticipation; head/torso continuity; framing",full body if support transfer is ambiguous
+walk_stop,core,Transition from walking to standing,final contact and stabilization,"deceleration; residual sway; head/torso continuity",full body if foot plant is ambiguous
+turn_left_90,core,Left 90-degree turn,turn initiation through recovery,"pelvis-thorax-head sequencing; gaze; temporal continuity",full body for support foot and knee tracking
+turn_right_90,core,Right 90-degree turn,turn initiation through recovery,"pelvis-thorax-head sequencing; gaze; temporal continuity",full body for support foot and knee tracking
+turn_180,release,Turn around 180 degrees,entry pivot and exit,"balance; head/gaze strategy; spine coordination",full body required
+curve_left,release,Gradual left curved walk,steady curved interval,"continuous torso and head coordination; framing",full body if root path is ambiguous
+curve_right,release,Gradual right curved walk,steady curved interval,"continuous torso and head coordination; framing",full body if root path is ambiguous
+speed_change,release,Accelerate and decelerate,one complete speed transition,"cadence; vertical oscillation; head stabilization",full body if stride adaptation is ambiguous
+sidestep_left,extended,Side step left,loading and lateral transfer,"lateral tilt; head stability; shoulder balance",full body required
+sidestep_right,extended,Side step right,loading and lateral transfer,"lateral tilt; head stability; shoulder balance",full body required
+walk_backward,extended,Walk backward,at least two complete gait cycles,"posture; head/gaze; temporal stability",full body required

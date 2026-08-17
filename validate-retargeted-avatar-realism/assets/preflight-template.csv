@@ -1,0 +1,12 @@
+check_id,category,source_value,target_value,status,evidence,correction,notes
+root_reference,placement,,,INCOMPLETE_EVIDENCE,,,
+ground_plane,placement,,,INCOMPLETE_EVIDENCE,,,
+linear_units,coordinates,,,INCOMPLETE_EVIDENCE,,,
+scale,coordinates,,,INCOMPLETE_EVIDENCE,,,
+up_axis,coordinates,,,INCOMPLETE_EVIDENCE,,,
+forward_axis,coordinates,,,INCOMPLETE_EVIDENCE,,,
+handedness,coordinates,,,INCOMPLETE_EVIDENCE,,,
+facing_direction,placement,,,INCOMPLETE_EVIDENCE,,,
+reference_tpose,pose,,,INCOMPLETE_EVIDENCE,,,
+bind_pose_provenance,pose,,,INCOMPLETE_EVIDENCE,,,
+root_motion_treatment,motion,,,INCOMPLETE_EVIDENCE,,,
