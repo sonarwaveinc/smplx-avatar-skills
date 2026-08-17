@@ -1,0 +1,2 @@
+motion_id,start_time,end_time,view,playback_speed,region,feature,source_observation,target_observation,fidelity_status,realism_status,defect_labels,severity,confidence,evidence_limitations
+REPLACE,00:00.000,00:00.000,production,1.0,REPLACE,REPLACE,REPLACE,REPLACE,INCOMPLETE_EVIDENCE,INCOMPLETE_EVIDENCE,,INCOMPLETE_EVIDENCE,LOW,REPLACE

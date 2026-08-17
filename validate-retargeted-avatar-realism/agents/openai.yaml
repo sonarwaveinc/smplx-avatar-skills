@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate Retargeted Avatar Realism"
+  short_description: "Judge retargeted motion fidelity and realism"
+  default_prompt: "Use $validate-retargeted-avatar-realism to compare synchronized source and target avatar motion for fidelity and realism."
